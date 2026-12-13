@@ -1,0 +1,4 @@
+package algorithm.challenge.datastructuresandalgorithmsquest;
+
+public class HowManyNumbersAreSmallerThanTheCurrentNumberArray2Q2 {
+}
