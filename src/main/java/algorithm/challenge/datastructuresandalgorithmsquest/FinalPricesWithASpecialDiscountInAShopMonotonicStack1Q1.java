@@ -1,4 +1,0 @@
-package algorithm.challenge.datastructuresandalgorithmsquest;
-
-public class FinalPricesWithASpecialDiscountInAShopMonotonicStack1Q1 {
-}
